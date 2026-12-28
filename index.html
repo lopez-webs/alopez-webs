@@ -14,6 +14,8 @@
       --wa: #25d366;
       --wa-texto: #07190e;
       --hover: #222227;
+      --vino-pill: #4b1423;
+      --oro-pill: #d4af6a;
     }
 
     * {
@@ -116,6 +118,33 @@
       background-color: #20be5b;
     }
 
+    /* Sello DEMO y mensaje para la nueva demo Editorial Launch */
+    .btn-editorial {
+      border-color: rgba(212, 175, 106, 0.38);
+      justify-content: space-between;
+    }
+
+    .pill-demo {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background-color: var(--vino-pill);
+      color: var(--oro-pill);
+      border: 1px solid rgba(212, 175, 106, 0.35);
+      flex-shrink: 0;
+    }
+
+    .demo-aviso {
+      font-size: 0.78rem;
+      color: var(--suave);
+      line-height: 1.35;
+      margin-top: -4px;
+      padding: 0 4px;
+    }
+
     /* Botón discreto de correo */
     .btn-correo {
       background: transparent;
@@ -124,70 +153,4 @@
       font-size: 0.85rem;
       font-weight: 500;
       padding: 10px;
-      margin-top: 4px;
-    }
-
-    .btn-correo:hover {
-      background: transparent;
-      color: var(--texto);
-      text-decoration: underline;
-    }
-
-    footer {
-      margin-top: 28px;
-      font-size: 0.78rem;
-      color: #6b7280;
-    }
-  </style>
-</head>
-<body>
-
-  <main class="contenedor">
-    <!-- Avatar con iniciales (puedes cambiarlo luego por un <img>) -->
-    <div class="avatar">AL</div>
-
-    <h1>A. López</h1>
-    <p class="bio">
-      Desarrollador de páginas web a medida para marcas y tiendas | GT<br />
-          Catálogos y mantenimiento de calidad.
-    </p>
-
-    <nav class="enlaces" aria-label="Enlaces principales">
-      <!-- 1. Botón principal de WhatsApp (reemplaza 50200000000 por tu número real) -->
-      <a
-        class="btn btn-wa"
-        href="https://wa.me/50247631884?text=Hola%20Andrew%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20un%20cat%C3%A1logo%20web%20para%20mi%20tienda."
-        target="_blank"
-        rel="noopener"
-      >
-        Cotizar por WhatsApp
-      </a>
-
-        <!-- Botón Demo 1 -->
-      <a class="btn" href="./demo-moda.html">
-        Ver Demo 1 — Moda / Drops
-      </a>
-
-      <!-- Botón Demo 2 -->
-      <a class="btn" href="./demo-joyeria.html">
-        Ver Demo 2 — Accesorios / Joyería
-      </a>
-
-      <!-- Botón Demo 3 -->
-      <a class="btn" href="./demo-menu.html">
-        Ver Demo 3 — Local físico / Menú
-      </a>
-
-      <!-- 5. Correo discreto -->
-      <a class="btn btn-correo" href="mailto:itzdrxw+webs@gmail.com">
-        itzdrxw+webs@gmail.com
-      </a>
-    </nav>
-
-    <footer>
-      © 2026 A. López • Guatemala
-    </footer>
-  </main>
-
-</body>
-</html>
+      margin-top: 4
