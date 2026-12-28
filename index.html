@@ -120,7 +120,8 @@
 
     /* Sello DEMO y mensaje para la nueva demo Editorial Launch */
     .btn-editorial {
-      border-color: rgba(212, 175, 106, 0.38);
+      background: linear-gradient(135deg, #2b0d16, #17171a);
+      border-color: rgba(212, 175, 106, 0.55);
       justify-content: space-between;
     }
 
@@ -153,4 +154,72 @@
       font-size: 0.85rem;
       font-weight: 500;
       padding: 10px;
-      margin-top: 4
+      margin-top: 4px;
+    }
+
+    .btn-correo:hover {
+      background: transparent;
+      color: var(--texto);
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.78rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="contenedor">
+    <div class="avatar">AL</div>
+
+    <h1>A. López</h1>
+    <p class="bio">
+      Desarrollador de páginas web a medida para marcas y tiendas | GT<br />
+      Catálogos y mantenimiento de calidad.
+    </p>
+
+    <nav class="enlaces" aria-label="Enlaces principales">
+      <a
+        class="btn btn-wa"
+        href="https://wa.me/50247631884?text=Hola%20A.%20L%C3%B3pez%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20un%20cat%C3%A1logo%20web%20para%20mi%20tienda."
+        target="_blank"
+        rel="noopener"
+      >
+        Cotizar por WhatsApp
+      </a>
+
+      <a class="btn" href="./demo-moda.html">
+        Ver Demo 1 — Moda / Drops
+      </a>
+
+      <a class="btn" href="./demo-joyeria.html">
+        Ver Demo 2 — Accesorios / Joyería
+      </a>
+
+      <a class="btn" href="./demo-menu.html">
+        Ver Demo 3 — Local físico / Menú
+      </a>
+
+      <a class="btn btn-editorial" href="./demo-editorial-maquillaje/" target="_blank" rel="noopener">
+        <span>Demo 4 — Maison Velours (Maquillaje)</span>
+        <span class="pill-demo">DEMO</span>
+      </a>
+      <p class="demo-aviso">
+        Editorial Launch · 15 productos, Navidad 5%–50% OFF y paleta crema/burgundy.
+      </p>
+
+      <a class="btn btn-correo" href="mailto:itzdrxw+webs@gmail.com">
+        itzdrxw+webs@gmail.com
+      </a>
+    </nav>
+
+    <footer>
+      © 2026 A. López • Guatemala
+    </footer>
+  </main>
+
+</body>
+</html>
