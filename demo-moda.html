@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEMO — Moda & Drops | A. López</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b0b0c;
+      color: #f4f4f5;
+      padding: 16px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .demo-bar {
+      background: #f59e0b;
+      color: #111;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      letter-spacing: 0.4px;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .back {
+      color: #a1a1aa;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .brand {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .brand h1 {
+      font-size: 26px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .brand p {
+      color: #a1a1aa;
+      font-size: 13px;
+      margin-top: 6px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .card {
+      background: #16161a;
+      border: 1px solid #26262c;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .img-box {
+      height: 120px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #27272a, #18181b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #a1a1aa;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 10px;
+      color: #22c55e;
+      font-weight: 700;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .meta {
+      font-size: 12px;
+      color: #a1a1aa;
+      margin-bottom: 8px;
+    }
+    .price {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      background: #22c55e;
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 9px;
+      border-radius: 8px;
+    }
+    .footer {
+      text-align: center;
+      color: #71717a;
+      font-size: 11px;
+      margin-top: 26px;
+      padding-bottom: 16px;
+    }
+    .footer a { color: #a1a1aa; }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">DEMO — Ejemplo de catálogo web | alopez.web</div>
+
+  <div class="top">
+    <a class="back" href="./index.html">← Volver a alopez.web</a>
+    <span style="font-size:12px;color:#71717a;">GTQ</span>
+  </div>
+
+  <div class="brand">
+    <h1>NOVA STREET</h1>
+    <p>Drop 04 • Envíos a todo el país (Capital y departamentos)</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <div class="img-box">Hoodie Negro</div>
+        <span class="tag">Disponible</span>
+        <div class="title">Hoodie Boxy Fit</div>
+        <div class="meta">Tallas: S, M, L, XL</div>
+        <div class="price">Q285</div>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/50247631884?text=Hola%2C%20vi%20la%20DEMO%20de%20Moda%20de%20alopez.web%20y%20quiero%20un%20cat%C3%A1logo%20as%C3%AD%20para%20mi%20tienda.">Pedir por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box">Cargo Beige</div>
+        <span class="tag">Últimas piezas</span>
+        <div class="title">Pantalón Cargo Wide</div>
+        <div class="meta">Tallas: 28, 30, 32</div>
+        <div class="price">Q320</div>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/50247631884?text=Hola%2C%20vi%20la%20DEMO%20de%20Moda%20de%20alopez.web%20y%20quiero%20un%20cat%C3%A1logo%20as%C3%AD%20para%20mi%20tienda.">Pedir por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box">Tee Oversize</div>
+        <span class="tag">Nuevo</span>
+        <div class="title">Camiseta Heavyweight</div>
+        <div class="meta">Negro / Blanco / Gris</div>
+        <div class="price">Q145</div>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/50247631884?text=Hola%2C%20vi%20la%20DEMO%20de%20Moda%20de%20alopez.web%20y%20quiero%20un%20cat%C3%A1logo%20as%C3%AD%20para%20mi%20tienda.">Pedir por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box">Gorra 6-Panel</div>
+        <span class="tag">Disponible</span>
+        <div class="title">Gorra Minimalista</div>
+        <div class="meta">Talla única ajustable</div>
+        <div class="price">Q120</div>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/50247631884?text=Hola%2C%20vi%20la%20DEMO%20de%20Moda%20de%20alopez.web%20y%20quiero%20un%20cat%C3%A1logo%20as%C3%AD%20para%20mi%20tienda.">Pedir por WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    Catálogo demostrativo diseñado por <a href="./index.html">alopez.web</a> • Guatemala
+  </div>
+</body>
+</html>
